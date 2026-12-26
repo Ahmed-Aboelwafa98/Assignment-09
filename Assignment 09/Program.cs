@@ -25,6 +25,17 @@
             //One situation where deep copy would be safer than shallow copy is when you have an object that contains mutable reference-type members, and you want to create a new object that is completely independent of the original object. In this case, using a deep copy ensures that any changes made to the reference-type members of the new object will not affect the original object, and vice versa. This can help prevent unintended side effects and make your code more robust.
 
             #endregion
+            #region Quesation03 Static Members
+            //a) What is a static field, and how is it different from an instance field?
+            //A static field is a variable that is shared among all instances of a class, while an instance field is a variable that belongs to a specific instance of a class. Static fields are declared using the static keyword and can be accessed without creating an instance of the class, while instance fields require an instance of the class to be accessed.
+            //b) What is a static method? Can a static method directly access instance members?
+            //A static method is a method that belongs to the class itself rather than to any specific instance of the class. It can be called without creating an instance of the class. A static method cannot directly access instance members (fields or methods) because it does not have a reference to any specific instance of the class. To access instance members, a static method would need to create an instance of the class or receive an instance as a parameter.
+            //c) What is a static constructor, and when is it executed?
+            //A static constructor is a special constructor that is used to initialize static members of a class. It is executed automatically by the runtime before any static members are accessed or any instances of the class are created. A static constructor does not take any parameters and cannot be called directly. It is executed only once, regardless of how many instances of the class are created.
+            //d) What is a static class? Can you create an object from a static class?
+            //A static class is a class that cannot be instantiated and can only contain static members (fields, methods, properties, etc.). You cannot create an object from a static class because it is not meant to represent an instance of an object. Instead, it serves as a container for related static members that can be accessed directly through the class itself.
+
+            #endregion
         }
     }
 }
