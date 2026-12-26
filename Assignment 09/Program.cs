@@ -36,6 +36,17 @@
             //A static class is a class that cannot be instantiated and can only contain static members (fields, methods, properties, etc.). You cannot create an object from a static class because it is not meant to represent an instance of an object. Instead, it serves as a container for related static members that can be accessed directly through the class itself.
 
             #endregion
+            #region Question04 Extension Methods
+            //a) What is an Extension Method?
+            //A static method that adds behavior to an existing type without modifying or inheriting from it. It is called like an instance method.
+            //b) What keyword must be used in the first parameter of an extension method?
+            //The first parameter of an extension method must use the "this" keyword, followed by the type that the method is extending.
+            //c) Where must an extension method be declared?
+            //An extension method must be declared in a static class. The static class can be in any namespace, but it must be accessible to the code that wants to use the extension method.
+            //d) Can an extension method access private members of the class it extends?
+            //No, an extension method cannot access private members of the class it extends. Extension methods can only access public and protected members of the class they are extending. They do not have special access privileges to the private members of the class.
+
+            #endregion
         }
     }
 }
